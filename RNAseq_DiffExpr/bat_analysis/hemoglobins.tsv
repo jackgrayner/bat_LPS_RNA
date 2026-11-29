@@ -1,0 +1,11 @@
+Accession	Begin	End	Chromosome	Orientation	Name	Symbol	Gene ID	Gene Type	Transcripts accession	Protein accession	Protein length	Locus tag
+NW_025333845.1	421986	423463		minus	LOW QUALITY PROTEIN: hemoglobin subunit beta-like	LOC123819185	123819185	protein-coding	XM_045839478.1	XP_045695434.1	147	
+NW_025333845.1	428193	429697		minus	hemoglobin subunit beta	LOC123819184	123819184	protein-coding	XM_045839476.1	XP_045695432.1	147	
+NW_025333845.1	434781	436241		minus	hemoglobin subunit epsilon-2	LOC123819187	123819187	protein-coding	XM_045839480.1	XP_045695436.1	147	
+NW_025333845.1	445951	447274		minus	hemoglobin subunit epsilon	LOC123819186	123819186	protein-coding	XM_045839479.1	XP_045695435.1	147	
+NW_025333928.1	8034508	8038299		minus	alpha-hemoglobin-stabilizing protein	LOC123825647	123825647	protein-coding	XM_045849244.1	XP_045705200.1	92	
+NW_025333928.1	11015126	11023446		plus	hemoglobin subunit zeta isoform X1	HBZ	123825541	protein-coding	XM_045849038.1	XP_045704994.1	142	
+NW_025333928.1	11044477	11045290		plus	hemoglobin subunit mu	HBM	123825619	protein-coding	XM_045849174.1	XP_045705130.1	141	
+NW_025333928.1	11046940	11047889		plus	hemoglobin subunit alpha	LOC123825583	123825583	protein-coding	XM_045849121.1	XP_045705077.1	142	
+NW_025333928.1	11051641	11052597		plus	hemoglobin subunit alpha	LOC123825577	123825577	protein-coding	XM_045849116.1	XP_045705072.1	142	
+NW_025333928.1	11054638	11055426		plus	hemoglobin subunit theta-1	HBQ1	123825622	protein-coding	XM_045849181.1	XP_045705137.1	142	

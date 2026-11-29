@@ -1,0 +1,17 @@
+﻿Sample,Characteristics[sex],Characteristics[genotype],Characteristics[organism part],Characteristics[cell type],Characteristics[individual],treatment
+ERR4873402,female,H,blood,mononuclear cell,Pig#3744,LPS
+ERR4873403,female,H,blood,mononuclear cell,Pig#3758,LPS
+ERR4873404,male,H,blood,mononuclear cell,Pig#3818,LPS
+ERR4873405,male,H,blood,mononuclear cell,Pig#3819,LPS
+ERR4873406,male,H,blood,mononuclear cell,Pig#3837,LPS
+ERR4873407,female,H,blood,mononuclear cell,Pig#3709,LPS
+ERR4873408,female,H,blood,mononuclear cell,Pig#3882,LPS
+ERR4873409,male,H,blood,mononuclear cell,Pig#3988,LPS
+ERR4873426,female,H,blood,mononuclear cell,Pig#3744,C
+ERR4873427,female,H,blood,mononuclear cell,Pig#3758,C
+ERR4873428,male,H,blood,mononuclear cell,Pig#3818,C
+ERR4873429,female,H,blood,mononuclear cell,Pig#3709,C
+ERR4873430,male,H,blood,mononuclear cell,Pig#3819,C
+ERR4873431,male,H,blood,mononuclear cell,Pig#3837,C
+ERR4873432,female,H,blood,mononuclear cell,Pig#3882,C
+ERR4873433,male,H,blood,mononuclear cell,Pig#3988,C

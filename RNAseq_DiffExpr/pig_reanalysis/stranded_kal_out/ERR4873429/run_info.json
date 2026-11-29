@@ -1,0 +1,14 @@
+{
+	"n_targets": 157635,
+	"n_bootstraps": 50,
+	"n_processed": 23563250,
+	"n_pseudoaligned": 17670698,
+	"n_unique": 5561422,
+	"p_pseudoaligned": 75.0,
+	"p_unique": 23.6,
+	"kallisto_version": "0.52.0",
+	"index_version": 13,
+	"k-mer length": 31,
+	"start_time": "Tue Aug 18 22:46:32 2026",
+	"call": "kallisto quant -i pig --rf-stranded -b 50 -o ./stranded_kal_out/ERR4873429 ./ERR4873429_1.fastq.gz ./ERR4873429_2.fastq.gz"
+}
