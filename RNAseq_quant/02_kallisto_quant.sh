@@ -14,4 +14,4 @@ module load kallisto
 spp=$1
 
 #quantify samples S1 through S28 (or through arrange range defined above)
-kallisto quant -i $spp -b 50 -o ./kallisto/S${SLURM_ARRAY_TASK_ID} ./*S${SLURM_ARRAY_TASK_ID}_R1*.fastq.gz ./*S${SLURM_ARRAY_TASK_ID}_R2*.fastq.gz 
+kallisto quant  --rf-stranded -i $spp -b 50 -o ./kallisto/S${SLURM_ARRAY_TASK_ID} ./*S${SLURM_ARRAY_TASK_ID}_R1*.fastq.gz ./*S${SLURM_ARRAY_TASK_ID}_R2*.fastq.gz 
