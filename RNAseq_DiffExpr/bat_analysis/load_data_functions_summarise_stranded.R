@@ -384,7 +384,7 @@ g.ages.paired<-ggplot(samples.paired[samples.paired$Trtmt=="C0",],aes(x=Est.Age,
   ggtitle("Paired individuals")
 
 g.ages.th+g.ages.c0+g.ages.paired+plot_layout(nrow=3)
-ggsave("sex_age_distribution.png",width=4,height=8)
+#ggsave("sex_age_distribution.png",width=4,height=8)
 
 ## variance partition - exploratory (takes a while to run)
 

@@ -40,6 +40,7 @@ write.csv(res.th.vs.c0,"phase7_paired_th_vs_c0.csv",row.names = FALSE)
 
 ## inspecting some genes of interest
 res.th.vs.c0[res.th.vs.c0$gene %in% c("NFKB1","IL1A","IL1B","IL6"),]
+res.th.vs.c0[res.th.vs.c0$gene %in% c("TNF","NLRP3"),]
 res.th.vs.c0[res.th.vs.c0$gene %in% c("IL23R","TNFRSF11A","SLC11A1"),]
 
 ## plot PCA
@@ -552,8 +553,8 @@ dds.trt.th.age<-add_gene_info(data.frame(results(dds.all.th, name="Age",alpha=al
 dds.trt.th.sex<-add_gene_info(data.frame(results(dds.all.th, name="Sex_M_vs_F",alpha=alpha)))
 table(dds.trt.th.age$sig)
 table(dds.trt.th.sex$sig)
-#write.csv(dds.trt.th.age,"./phases3-7_TH_age_effect.csv",row.names = FALSE)
-#write.csv(dds.trt.th.sex,"./phases3-7_TH_sex_effect.csv",row.names = FALSE)
+write.csv(dds.trt.th.age,"./phases3-7_TH_age_effect.csv",row.names = FALSE)
+write.csv(dds.trt.th.sex,"./phases3-7_TH_sex_effect.csv",row.names = FALSE)
 
 #pca
 pca.sexage<-plotPCA(vst(dds.all.th),intgroup=c("Sex","Est.Age","Band","Phase.batch","STATUS","social","lnNLR"),returnData=TRUE,ntop=1000)
